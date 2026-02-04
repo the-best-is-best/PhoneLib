@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest>
+
+    <application>
+        <!--        <meta-data-->
+        <!--            android:name="com.tbib.phonelib.PhoneLibInitializer"-->
+        <!--            android:value="androidx.startup" />-->
+
+    </application>
+</manifest>

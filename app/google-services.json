@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "275386144626",
+    "project_id": "phonelib-eb02e",
+    "storage_bucket": "phonelib-eb02e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275386144626:android:fbf8be3d576ec676d22feb",
+        "android_client_info": {
+          "package_name": "com.example.phonelib"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqSCNeVQjURmJ7r5f_5e1rw8-gcWxl0vI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
